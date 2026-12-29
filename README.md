@@ -1,10 +1,12 @@
 # Depth Image Terrain Dataset for UAV Safe Landing
 
+[![DOI](https://zenodo.org)](https://doi.org)
+
 A public dataset of aerial depth images designed for computer vision and machine learning research in Unmanned Aerial Vehicle (UAV) terrain analysis and safe landing zone detection.
 
 ## 📥 Download Dataset
 
-The complete dataset is hosted via GitHub Releases (`v1.0.0`):
+The complete dataset is hosted via GitHub Releases (`v1.0.0`) and archived on [Zenodo](https://doi.org):
 
 * **[Download Dataset v1.0 (`depth_image_terrain_dataset_for_uav_safe_landing.zip` — 187 MB)](https://github.com)**
 
@@ -24,6 +26,7 @@ unzip depth_image_terrain_dataset_for_uav_safe_landing.zip -d uav_depth_dataset
 * **Modality:** Depth Imagery
 * **Archive Size:** 187 MB (`.zip`)
 * **Version:** `v1.0.0`
+* **DOI:** `10.5281/zenodo.25750187`
 
 ```text
 depth_image_terrain_dataset_for_uav_safe_landing/
@@ -39,16 +42,17 @@ This unlabeled depth dataset is suitable for:
 
 ## 📝 Citation
 
-If you use this dataset in your research, academic paper, or project, please cite it as:
+If you use this dataset in your research, academic paper, or project, please cite it using the Zenodo DOI:
 
 ```bibtex
-@misc{late2026uavdepth,
+@dataset{late2026uavdepth,
   author       = {Milind Late},
   title        = {Depth Image Terrain Dataset for UAV Safe Landing},
   year         = {2026},
-  publisher    = {GitHub},
-  howpublished \(= {\url{https://github.com}},\)
-  note         = {Version 1.0.0}
+  publisher    = {Zenodo},
+  version      = {v1.0.0},
+  doi          = {10.5281/zenodo.25750187},
+  url          = {https://doi.org}
 }
 ```
 
