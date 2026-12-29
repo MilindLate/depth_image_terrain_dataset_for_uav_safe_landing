@@ -1,6 +1,6 @@
 # Depth Image Terrain Dataset for UAV Safe Landing
 
-A public dataset of aerial depth images and terrain data designed to train and evaluate computer vision and machine learning models for autonomous Unmanned Aerial Vehicle (UAV) safe landing zone detection.
+A public dataset of aerial depth images designed for computer vision and machine learning research in Unmanned Aerial Vehicle (UAV) terrain analysis and safe landing zone detection.
 
 ## 📥 Download Dataset
 
@@ -20,24 +20,22 @@ unzip depth_image_terrain_dataset_for_uav_safe_landing.zip -d uav_depth_dataset
 
 ## 📂 Dataset Overview
 
-* **Task:** Safe Landing Zone (SLZ) Detection / Terrain Segmentation / Traversability Estimation
+* **Contents:** Raw / processed aerial depth images only (unlabeled)
 * **Modality:** Depth Imagery
 * **Archive Size:** 187 MB (`.zip`)
 * **Version:** `v1.0.0`
 
 ```text
 depth_image_terrain_dataset_for_uav_safe_landing/
-├── images/        # Depth image frames
-├── labels/        # Ground-truth annotations / masks
-└── README.md
+└── images/        # Aerial depth image frames (unlabeled)
 ```
 
 ## 🚀 Intended Use
 
-This dataset is built for researchers and developers working on:
-* Autonomous drone landing spot identification and hazard avoidance.
-* Depth-based terrain flatness and slope estimation.
-* Training lightweight real-time segmentation or object detection models (e.g., YOLO-seg, U-Net) for onboard UAV deployment.
+This unlabeled depth dataset is suitable for:
+* Custom annotation and labeling for Safe Landing Zone (SLZ) detection or terrain segmentation.
+* Self-supervised, semi-supervised, or unsupervised terrain representation learning.
+* Depth-based terrain flatness, roughness, and slope estimation experiments.
 
 ## 📝 Citation
 
@@ -49,7 +47,7 @@ If you use this dataset in your research, academic paper, or project, please cit
   title        = {Depth Image Terrain Dataset for UAV Safe Landing},
   year         = {2026},
   publisher    = {GitHub},
-  howpublished \(= {\url{https://github.com/MilindLate/depth_image_terrain_dataset_for_uav_safe_landing}},\)
+  howpublished \(= {\url{https://github.com}},\)
   note         = {Version 1.0.0}
 }
 ```
